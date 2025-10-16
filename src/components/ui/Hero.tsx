@@ -37,7 +37,9 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-xl text-gray-200 mb-8"
           >
-            Excellence Academy provides a nurturing environment where students discover their potential and develop the skills needed for lifelong success.
+            Excellence Academy provides a nurturing environment where students
+            discover their potential and develop the skills needed for lifelong
+            success.
           </motion.p>
 
           <motion.div
@@ -67,7 +69,7 @@ const Hero = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 1 }}
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+        className="absolute bottom-16 left-1/2 transform -translate-x-1/2"
       >
         <motion.div
           animate={{ y: [0, 10, 0] }}
