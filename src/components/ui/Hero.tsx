@@ -10,7 +10,7 @@ const Hero = () => {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/hero-bg.jpg"
+          src="/images/images2.0/school-home-picture.jpeg"
           alt="School campus"
           fill
           priority
@@ -37,9 +37,9 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-xl text-gray-200 mb-8"
           >
-            Excellence Academy provides a nurturing environment where students
-            discover their potential and develop the skills needed for lifelong
-            success.
+            Ahilya Gautam Vidyapeeth provides a nurturing environment where
+            students discover their potential and develop the skills needed for
+            lifelong success.
           </motion.p>
 
           <motion.div

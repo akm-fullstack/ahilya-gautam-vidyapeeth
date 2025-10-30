@@ -54,7 +54,7 @@ export default function ContactPage() {
       <div className="relative h-[40vh] flex items-center justify-center">
         <Image
           src="/images/contact-hero.jpg"
-          alt="Contact Excellence Academy"
+          alt="Contact Ahilya Gautam Vidyapeeth"
           fill
           className="object-cover"
         />
@@ -62,8 +62,7 @@ export default function ContactPage() {
         <div className="relative z-10 text-center text-white px-4">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
           <p className="text-xl max-w-2xl mx-auto">
-            We love to hear from you. Reach out with any questions or
-            inquiries.
+            We love to hear from you. Reach out with any questions or inquiries.
           </p>
         </div>
       </div>

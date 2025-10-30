@@ -7,21 +7,24 @@ import Image from "next/image";
 const testimonials = [
   {
     id: 1,
-    content: "Excellence Academy provided my child with not just academic knowledge, but also valuable life skills. The teachers are dedicated and the facilities are outstanding.",
+    content:
+      "Ahilya Gautam Vidyapeeth provided my child with not just academic knowledge, but also valuable life skills. The teachers are dedicated and the facilities are outstanding.",
     author: "Sarah Johnson",
     role: "Parent",
     avatar: "/images/testimonial-1.jpg",
   },
   {
     id: 2,
-    content: "As an alumnus, I can confidently say that my years at Excellence Academy shaped me into who I am today. The school's focus on holistic development gave me a strong foundation for success.",
+    content:
+      "As an alumnus, I can confidently say that my years at Ahilya Gautam Vidyapeeth shaped me into who I am today. The school's focus on holistic development gave me a strong foundation for success.",
     author: "Michael Chen",
     role: "Alumni, Class of 2018",
     avatar: "/images/testimonial-2.jpg",
   },
   {
     id: 3,
-    content: "The supportive environment at Excellence Academy helped my daughter build confidence and discover her passion for science. The teachers go above and beyond to ensure every student succeeds.",
+    content:
+      "The supportive environment at Ahilya Gautam Vidyapeeth helped my daughter build confidence and discover her passion for science. The teachers go above and beyond to ensure every student succeeds.",
     author: "Lisa Rodriguez",
     role: "Parent",
     avatar: "/images/testimonial-3.jpg",
@@ -42,9 +45,12 @@ const Testimonials = () => {
     <section className="py-16 bg-blue-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-800 mb-4">What Our Community Says</h2>
+          <h2 className="text-3xl font-bold text-gray-800 mb-4">
+            What Our Community Says
+          </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Hear from our parents, students, and alumni about their experiences at Excellence Academy.
+            Hear from our parents, students, and alumni about their experiences
+            at Ahilya Gautam Vidyapeeth.
           </p>
         </div>
 
@@ -68,7 +74,9 @@ const Testimonials = () => {
                   >
                     <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                   </svg>
-                  <p className="text-gray-700 text-lg mb-6">{testimonials[current].content}</p>
+                  <p className="text-gray-700 text-lg mb-6">
+                    {testimonials[current].content}
+                  </p>
                 </div>
                 <div className="flex items-center justify-center">
                   <div className="mr-4">
@@ -81,8 +89,12 @@ const Testimonials = () => {
                     />
                   </div>
                   <div className="text-left">
-                    <h4 className="font-semibold text-gray-800">{testimonials[current].author}</h4>
-                    <p className="text-gray-600">{testimonials[current].role}</p>
+                    <h4 className="font-semibold text-gray-800">
+                      {testimonials[current].author}
+                    </h4>
+                    <p className="text-gray-600">
+                      {testimonials[current].role}
+                    </p>
                   </div>
                 </div>
               </motion.div>

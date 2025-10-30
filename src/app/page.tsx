@@ -16,11 +16,11 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-gray-800 mb-4">
-                Welcome to Excellence Academy
+                Welcome to Ahilya Gautam Vidyapeeth
               </h2>
               <p className="text-gray-600 mb-6">
-                Founded in 1995, Excellence Academy has been a beacon of quality
-                education for over 25 years. Our mission is to provide a
+                Founded in 2016, Ahilya Gautam Vidyapeeth has been a beacon of
+                quality education for over 25 years. Our mission is to provide a
                 nurturing environment where students can develop academically,
                 socially, and emotionally.
               </p>
@@ -40,10 +40,10 @@ export default function Home() {
             </div>
             <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
               <Image
-                src="/images/school-building.jpg"
-                alt="Excellence Academy Campus"
+                src="/images/images2.0/school-gate.webp"
+                alt="Ahilya Gautam Vidyapeeth Campus"
                 fill
-                className="object-cover"
+                // className="object-cover"
               />
             </div>
           </div>
@@ -60,7 +60,8 @@ export default function Home() {
               Latest News & Events
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Stay updated with the latest happenings at Excellence Academy.
+              Stay updated with the latest happenings at Ahilya Gautam
+              Vidyapeeth.
             </p>
           </div>
 
@@ -111,7 +112,7 @@ export default function Home() {
                   April 28, 2023
                 </div>
                 <h3 className="text-xl font-bold text-gray-800 mb-2">
-                  Excellence Academy Wins Regional Sports Tournament
+                  Ahilya Gautam Vidyapeeth Wins Regional Sports Tournament
                 </h3>
                 <p className="text-gray-600 mb-4">
                   Our school basketball team emerged victorious in the regional
@@ -173,7 +174,7 @@ export default function Home() {
       <section className="py-16 bg-blue-600 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-6">
-            Ready to Join Excellence Academy?
+            Ready to Join Ahilya Gautam Vidyapeeth?
           </h2>
           <p className="text-xl mb-8 max-w-2xl mx-auto">
             Take the first step towards providing your child with an exceptional

@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Excellence Academy - Empowering Minds, Inspiring Futures",
+  title: "Ahilya Gautam Vidyapeeth - Empowering Minds, Inspiring Futures",
   description:
-    "Excellence Academy is a premier educational institution dedicated to providing quality education and nurturing well-rounded individuals.",
+    "Ahilya Gautam Vidyapeeth is a premier educational institution dedicated to providing quality education and nurturing well-rounded individuals.",
 };
 
 export default function RootLayout({
