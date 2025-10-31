@@ -8,26 +8,26 @@ const testimonials = [
   {
     id: 1,
     content:
-      "Ahilya Gautam Vidyapeeth provided my child with not just academic knowledge, but also valuable life skills. The teachers are dedicated and the facilities are outstanding.",
-    author: "Sarah Johnson",
+      "अहिल्या गौतम विद्या पीठ में मेरे बच्चों का अनुभव बेहद शानदार रहा। यहाँ के शिक्षक न केवल पढ़ाई में मदद करते हैं बल्कि बच्चों के व्यक्तित्व विकास पर भी ध्यान देते हैं। मैं बहुत खुश हूँ कि मेरे बच्चे इस स्कूल का हिस्सा हैं।",
+    author: "Ajay Mishra",
     role: "Parent",
-    avatar: "/images/testimonial-1.jpg",
+    avatar: "/images/images2.0/sample-photo.webp",
   },
   {
     id: 2,
     content:
-      "As an alumnus, I can confidently say that my years at Ahilya Gautam Vidyapeeth shaped me into who I am today. The school's focus on holistic development gave me a strong foundation for success.",
-    author: "Michael Chen",
-    role: "Alumni, Class of 2018",
-    avatar: "/images/testimonial-2.jpg",
+      "Ahilya Gautam Vidyapeeth has been a wonderful place for my child. The teachers are highly supportive and focus not just on academics but also on overall personality development. We are truly grateful to be part of this community.",
+    author: "Mahesh Thakur",
+    role: "Parent",
+    avatar: "/images/images2.0/sample-photo.webp",
   },
   {
     id: 3,
     content:
-      "The supportive environment at Ahilya Gautam Vidyapeeth helped my daughter build confidence and discover her passion for science. The teachers go above and beyond to ensure every student succeeds.",
-    author: "Lisa Rodriguez",
+      "हमर बेटा अहिल्या गौतम विद्या पीठ में पढ़ रहल अछि त’ हम बहुत संतुष्ट छी। गुरुजी सब पढ़ाई संग-संग बच्चा के संस्कार आ चरित्र विकास परो ध्यान दैत छथि। हमरा बहुत नीक लागल जे हमर बच्चा एहि स्कूल में अछि।",
+    author: "Ramesh Mandal",
     role: "Parent",
-    avatar: "/images/testimonial-3.jpg",
+    avatar: "/images/images2.0/sample-photo.webp",
   },
 ];
 
@@ -83,7 +83,7 @@ const Testimonials = () => {
                     <Image
                       src={testimonials[current].avatar}
                       alt={testimonials[current].author}
-                      width={60}
+                      width={100}
                       height={60}
                       className="rounded-full object-cover"
                     />

@@ -1,5 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
+import {
+  DocumentTextIcon,
+  IdentificationIcon,
+  CameraIcon,
+  AcademicCapIcon,
+  ArrowRightEndOnRectangleIcon,
+  CheckCircleIcon,
+  UserIcon,
+} from "@heroicons/react/24/outline";
 
 export const metadata = {
   title: "Admissions - Ahilya Gautam Vidyapeeth",
@@ -7,13 +16,34 @@ export const metadata = {
     "Learn about the admissions process, requirements, and tuition fees at Ahilya Gautam Vidyapeeth.",
 };
 
+// Helper component for list items
+interface RequirementItemProps {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+}
+
+function RequirementItem({ icon, title, description }: RequirementItemProps) {
+  return (
+    <li className="flex items-start gap-4">
+      <div className="flex-shrink-0 w-8 h-8 flex items-center justify-center text-blue-600 mt-1">
+        {icon}
+      </div>
+      <div>
+        <span className="font-semibold text-gray-800 text-lg">{title}</span>
+        <p className="text-gray-600">{description}</p>
+      </div>
+    </li>
+  );
+}
+
 export default function AdmissionsPage() {
   return (
     <div className="pt-16">
       {/* Hero Section */}
-      <div className="relative h-[50vh] flex items-center justify-center">
+      <div className="relative h-[60vh] flex items-center justify-center">
         <Image
-          src="/images/admissions-hero.jpg"
+          src="/images/images2.0/project-exhibition.webp"
           alt="Admissions at Ahilya Gautam Vidyapeeth"
           fill
           className="object-cover"
@@ -152,149 +182,115 @@ export default function AdmissionsPage() {
       </section>
 
       {/* Admissions Requirements */}
-      <section className="py-16">
+      <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-800 mb-12 text-center">
             Admissions Requirements
           </h2>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* New 2-column layout (replaces image) */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+            {/* Column 1: Required Documents */}
             <div>
               <h3 className="text-2xl font-bold text-gray-800 mb-6">
                 Required Documents
               </h3>
-              <ul className="space-y-4">
-                <li className="flex items-start gap-3">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="h-6 w-6 text-blue-600 flex-shrink-0 mt-0.5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  <div>
-                    <span className="font-semibold text-gray-800">
-                      Completed Application Form
-                    </span>
-                    <p className="text-gray-600">
-                      All sections must be filled out completely and accurately.
-                    </p>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="h-6 w-6 text-blue-600 flex-shrink-0 mt-0.5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  <div>
-                    <span className="font-semibold text-gray-800">
-                      Academic Records
-                    </span>
-                    <p className="text-gray-600">
-                      Transcripts or report cards from the previous two years.
-                    </p>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="h-6 w-6 text-blue-600 flex-shrink-0 mt-0.5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  <div>
-                    <span className="font-semibold text-gray-800">
-                      Teacher Recommendations
-                    </span>
-                    <p className="text-gray-600">
-                      Two recommendations from current teachers (forms
-                      provided).
-                    </p>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="h-6 w-6 text-blue-600 flex-shrink-0 mt-0.5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  <div>
-                    <span className="font-semibold text-gray-800">
-                      Standardized Test Results
-                    </span>
-                    <p className="text-gray-600">
-                      If available (not required for all grade levels).
-                    </p>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="h-6 w-6 text-blue-600 flex-shrink-0 mt-0.5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  <div>
-                    <span className="font-semibold text-gray-800">
-                      Application Fee
-                    </span>
-                    <p className="text-gray-600">
-                      Non-refundable $75 application processing fee.
-                    </p>
-                  </div>
-                </li>
+              <ul className="space-y-6">
+                <RequirementItem
+                  icon={<DocumentTextIcon className="w-7 h-7" />}
+                  title="Birth Certificate"
+                  description="Original or certified copy for age verification (for LKG/UKG & Class 1)."
+                />
+                <RequirementItem
+                  icon={<IdentificationIcon className="w-7 h-7" />}
+                  title="Aadhaar Card"
+                  description="Photocopy of the student's and parent's/guardian's Aadhaar Card."
+                />
+                <RequirementItem
+                  icon={<CameraIcon className="w-7 h-7" />}
+                  title="Passport-size Photographs"
+                  description="Three recent passport-size photographs of the student."
+                />
+                <RequirementItem
+                  icon={<AcademicCapIcon className="w-7 h-7" />}
+                  title="Previous Class Report Card"
+                  description="Photocopy of the report card from the previous class (if applicable)."
+                />
+                <RequirementItem
+                  icon={<ArrowRightEndOnRectangleIcon className="w-7 h-7" />}
+                  title="Transfer Certificate (TC)"
+                  description="Original TC from the previous school is required for admission to Class 2 and above."
+                />
               </ul>
             </div>
 
-            <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
-              <Image
-                src="/images/admissions-requirements.jpg"
-                alt="Student working on application"
-                fill
-                className="object-cover"
-              />
+            {/* Column 2: Eligibility & Process */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-bold text-gray-800 mb-6">
+                Eligibility & Process
+              </h3>
+
+              {/* Eligibility */}
+              <div className="mb-8">
+                <div className="flex items-center gap-3 mb-3">
+                  <UserIcon className="w-6 h-6 text-blue-600" />
+                  <h4 className="text-xl font-semibold text-gray-700">
+                    Eligibility
+                  </h4>
+                </div>
+                <p className="text-gray-600">
+                  Admission is open for classes LKG to Class 8. The child must
+                  meet the minimum age requirement for their class as per
+                  government norms.
+                </p>
+              </div>
+
+              {/* Process */}
+              <div>
+                <div className="flex items-center gap-3 mb-4">
+                  <CheckCircleIcon className="w-6 h-6 text-blue-600" />
+                  <h4 className="text-xl font-semibold text-gray-700">
+                    Our Simple 3-Step Process
+                  </h4>
+                </div>
+                <ol className="relative border-l border-gray-200 space-y-6 ml-3">
+                  <li className="ml-6">
+                    <span className="absolute flex items-center justify-center w-6 h-6 bg-blue-100 rounded-full -left-3 ring-8 ring-white">
+                      <span className="font-bold text-blue-800">1</span>
+                    </span>
+                    <h5 className="font-semibold text-gray-800">
+                      Collect Form
+                    </h5>
+                    <p className="text-sm text-gray-600">
+                      Visit the school office to collect the admission form.
+                    </p>
+                  </li>
+                  <li className="ml-6">
+                    <span className="absolute flex items-center justify-center w-6 h-6 bg-blue-100 rounded-full -left-3 ring-8 ring-white">
+                      <span className="font-bold text-blue-800">2</span>
+                    </span>
+                    <h5 className="font-semibold text-gray-800">
+                      Submit Documents
+                    </h5>
+                    <p className="text-sm text-gray-600">
+                      Submit the completed form along with all the required
+                      documents.
+                    </p>
+                  </li>
+                  <li className="ml-6">
+                    <span className="absolute flex items-center justify-center w-6 h-6 bg-blue-100 rounded-full -left-3 ring-8 ring-white">
+                      <span className="font-bold text-blue-800">3</span>
+                    </span>
+                    <h5 className="font-semibold text-gray-800">
+                      Interaction & Confirmation
+                    </h5>
+                    <p className="text-sm text-gray-600">
+                      A brief interaction with the child and parents will be
+                      scheduled, followed by admission confirmation.
+                    </p>
+                  </li>
+                </ol>
+              </div>
             </div>
           </div>
         </div>
@@ -303,12 +299,12 @@ export default function AdmissionsPage() {
       {/* Tuition and Fees */}
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-gray-800 mb-12 text-center">
+          {/* <h2 className="text-3xl font-bold text-gray-800 mb-12 text-center">
             Tuition and Fees
-          </h2>
+          </h2> */}
 
           <div className="max-w-4xl mx-auto">
-            <div className="bg-white rounded-lg shadow-md overflow-hidden mb-8">
+            {/* <div className="bg-white rounded-lg shadow-md overflow-hidden mb-8">
               <div className="bg-blue-600 text-white p-4">
                 <h3 className="text-xl font-bold">2023-2024 Academic Year</h3>
               </div>
@@ -389,7 +385,7 @@ export default function AdmissionsPage() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             <h3 className="text-2xl font-bold text-gray-800 mb-6">
               Financial Aid and Scholarships

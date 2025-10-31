@@ -1,21 +1,99 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
+import { useCallback, useEffect, useState } from "react";
+// import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/24/outline";
+
+const slides = [
+  {
+    src: "/images/images2.0/school-home-picture.webp",
+    alt: "Ahilya Gautam Vidyapeeth campus",
+  },
+  {
+    src: "/images/images2.0/student-with-medal.webp",
+    alt: "Students in a modern classroom",
+  },
+  {
+    src: "/images/images2.0/project-exhibition.webp",
+    alt: "School library reading hall",
+  },
+  {
+    src: "/images/images2.0/mithila-haat.webp",
+    alt: "School library reading hall",
+  },
+];
+
+const variants = {
+  enter: {
+    opacity: 0,
+  },
+  center: {
+    opacity: 1,
+    transition: {
+      duration: 0.8,
+    },
+  },
+  exit: {
+    opacity: 0,
+    transition: {
+      duration: 0.5,
+    },
+  },
+};
 
 const Hero = () => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  const handleNext = useCallback(() => {
+    setCurrentIndex((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
+  }, []);
+
+  // const handlePrev = () => {
+  //   setCurrentIndex((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
+  // };
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      handleNext();
+    }, 5000); // Change slide every 5 seconds
+
+    // Clear the timer when the component unmounts or currentIndex changes
+    return () => clearTimeout(timer);
+  }, [currentIndex, handleNext]);
+
   return (
     <div className="relative h-screen flex items-center overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <Image
+        {/* <Image
           src="/images/images2.0/school-home-picture.jpeg"
           alt="School campus"
           fill
           priority
           className="object-cover"
-        />
+        /> */}
+        <AnimatePresence initial={false} mode="wait">
+          <motion.div
+            key={currentIndex} // This is crucial for AnimatePresence
+            variants={variants}
+            initial="enter"
+            animate="center"
+            exit="exit"
+            className="absolute inset-0"
+          >
+            {/* Replaced Next.js <Image> with standard <img> to fix error */}
+            <Image
+              src={slides[currentIndex].src}
+              alt={slides[currentIndex].alt}
+              fill
+              className="object-cover w-full h-full"
+            />
+            {/* Overlay */}
+            <div className="absolute inset-0 bg-black/10" />
+          </motion.div>
+        </AnimatePresence>
         <div className="absolute inset-0 bg-black/50" />
       </div>
 
@@ -63,6 +141,22 @@ const Hero = () => {
           </motion.div>
         </div>
       </div>
+
+      {/* Carousel Navigation Arrows */}
+      {/* <button
+        onClick={handlePrev}
+        className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-20 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white p-3 rounded-full transition-colors"
+        aria-label="Previous slide"
+      >
+        <ChevronLeftIcon className="w-6 h-6" />
+      </button>
+      <button
+        onClick={handleNext}
+        className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-20 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white p-3 rounded-full transition-colors"
+        aria-label="Next slide"
+      >
+        <ChevronRightIcon className="w-6 h-6" />
+      </button> */}
 
       {/* Animated scroll indicator */}
       <motion.div

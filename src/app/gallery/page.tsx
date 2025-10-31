@@ -7,13 +7,77 @@ export const metadata = {
     "Browse photos of our campus, students, events, and activities at Ahilya Gautam Vidyapeeth.",
 };
 
+
+const galleryImages = [
+  {
+    src: "/images/images2.0/computer-lab.webp",
+    alt: "Students in computer lab",
+    caption: "Computer Lab",
+  },
+  {
+    src: "/images/images2.0/library.webp",
+    alt: "School library",
+    caption: "Library",
+  },
+  {
+    src: "/images/images2.0/sports-prize.webp",
+    alt: "Students receiving sports prize",
+    caption: "Sports Award",
+  },
+  {
+    src: "/images/images2.0/students-khokho.webp",
+    alt: "Students playing kho-kho",
+    caption: "Kho-Kho Game",
+  },
+  {
+    src: "/images/images2.0/project-exhibition.webp",
+    alt: "Students at project exhibition",
+    caption: "Project Exhibition",
+  },
+  {
+    src: "/images/images2.0/student-game.webp",
+    alt: "Student playing outdoor game",
+    caption: "Outdoor Game",
+  },
+  {
+    src: "/images/images2.0/student-game2.webp",
+    alt: "Students playing on field",
+    caption: "Sports Activity",
+  },
+  {
+    src: "/images/images2.0/rangoli.webp",
+    alt: "Students creating rangoli art",
+    caption: "Rangoli Art",
+  },
+  {
+    src: "/images/studentsWithCertificate.webp",
+    alt: "Students holding certificates",
+    caption: "Certificate Distribution",
+  },
+  {
+    src: "/images/images2.0/student-with-medal.webp",
+    alt: "Student with medal",
+    caption: "Medal Winner",
+  },
+  {
+    src: "/images/images2.0/student-with-maulana.webp",
+    alt: "Student with Maulana",
+    caption: "Special Guest Visit",
+  },
+  {
+    src: "/images/images2.0/teacher-group-photo.webp",
+    alt: "Teachers group photo",
+    caption: "Faculty Group",
+  },
+];
+
 export default function GalleryPage() {
   return (
     <div className="pt-16">
       {/* Hero Section */}
-      <div className="relative h-[40vh] flex items-center justify-center">
+      <div className="relative h-[60vh] flex items-center justify-center">
         <Image
-          src="/images/gallery-hero.jpg"
+          src="/images/images2.0/mithilahaat-group-photo.webp"
           alt="Ahilya Gautam Vidyapeeth Photo Gallery"
           fill
           className="object-cover"
@@ -45,7 +109,7 @@ export default function GalleryPage() {
           </div>
 
           {/* Filter Buttons */}
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
+          {/* <div className="flex flex-wrap justify-center gap-3 mb-12">
             <button className="px-5 py-2 bg-blue-600 text-white rounded-full font-medium">
               All Photos
             </button>
@@ -64,180 +128,34 @@ export default function GalleryPage() {
             <button className="px-5 py-2 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full font-medium transition-colors">
               Events
             </button>
-          </div>
+          </div> */}
 
           {/* Photo Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            {/* Row 1 */}
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-1.jpg"
-                alt="Students in science lab"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Science Lab Experiments
-                </p>
+            {galleryImages.map((image, index) => (
+              <div
+                key={index}
+                className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer"
+              >
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  className="object-cover hover:scale-105 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
+                  <p className="text-white p-4 font-medium">{image.caption}</p>
+                </div>
               </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-2.jpg"
-                alt="School campus"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Main Campus Building
-                </p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-3.jpg"
-                alt="Basketball game"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Championship Basketball Game
-                </p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-4.jpg"
-                alt="Art exhibition"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Student Art Exhibition
-                </p>
-              </div>
-            </div>
-
-            {/* Row 2 */}
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-5.jpg"
-                alt="Graduation ceremony"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Graduation Ceremony 2023
-                </p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-6.jpg"
-                alt="Music performance"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">Spring Concert</p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-7.jpg"
-                alt="Robotics competition"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Robotics Competition
-                </p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-8.jpg"
-                alt="School library"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">Modern Library</p>
-              </div>
-            </div>
-
-            {/* Row 3 */}
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-9.jpg"
-                alt="Sports field"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">Athletic Field</p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-10.jpg"
-                alt="School cafeteria"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">Modern Cafeteria</p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-11.jpg"
-                alt="Drama performance"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Annual Drama Production
-                </p>
-              </div>
-            </div>
-
-            <div className="relative h-64 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer">
-              <Image
-                src="/images/gallery-12.jpg"
-                alt="Computer lab"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end">
-                <p className="text-white p-4 font-medium">
-                  Computer Science Lab
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
 
           {/* Load More Button */}
-          <div className="text-center mt-12">
+          {/* <div className="text-center mt-12">
             <button className="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full font-medium transition-colors">
               Load More Photos
             </button>
-          </div>
+          </div> */}
         </div>
       </section>
     </div>

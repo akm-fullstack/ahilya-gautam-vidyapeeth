@@ -30,7 +30,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-gray-400 mb-4">
-              Providing quality education since 2020. Building tomorrow leaders
+              Providing quality education since 2016. Shaping tomorrow’s leaders
               today.
             </p>
             <div className="flex gap-4">
@@ -207,7 +207,7 @@ const Footer = () => {
           </motion.div>
 
           {/* Newsletter */}
-          <motion.div
+          {/* <motion.div
             initial={{ y: 20, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.6 }}
@@ -234,6 +234,23 @@ const Footer = () => {
                 Subscribe
               </button>
             </form>
+          </motion.div> */}
+
+          <motion.div
+            initial={{ y: 20, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.5, delay: 0.6 }}
+            viewport={{ once: true }}
+            className="col-span-1"
+          >
+            <h3 className="text-lg font-semibold mb-4">Campus Highlights</h3>
+            <ul className="space-y-2 text-gray-400">
+              <li>🏫 State-of-the-art Classrooms & Labs</li>
+              <li>🎨 Arts & Music Programs</li>
+              <li>⚽ Sports & Extracurricular Activities</li>
+              <li>🌿 Eco-friendly Campus & Green Initiatives</li>
+              <li>📚 Library with Modern Facilities</li>
+            </ul>
           </motion.div>
         </div>
 

@@ -51,9 +51,9 @@ export default function ContactPage() {
   return (
     <div className="pt-16">
       {/* Hero Section */}
-      <div className="relative h-[40vh] flex items-center justify-center">
+      <div className="relative h-[60vh] flex items-center justify-center">
         <Image
-          src="/images/contact-hero.jpg"
+          src="/images/schoolground.webp"
           alt="Contact Ahilya Gautam Vidyapeeth"
           fill
           className="object-cover"
@@ -116,7 +116,7 @@ export default function ContactPage() {
                       Address
                     </h3>
                     <p className="text-gray-600">
-                      123 Education Street, Knowledge City, 12345
+                      Mohanpur,singhwara, Darbhanga, Bihar 847307
                     </p>
                   </div>
                 </motion.div>
@@ -147,7 +147,7 @@ export default function ContactPage() {
                     <h3 className="text-lg font-semibold text-gray-800">
                       Phone
                     </h3>
-                    <p className="text-gray-600">(555) 123-4567</p>
+                    <p className="text-gray-600">091426 90392</p>
                   </div>
                 </motion.div>
 
@@ -177,7 +177,9 @@ export default function ContactPage() {
                     <h3 className="text-lg font-semibold text-gray-800">
                       Email
                     </h3>
-                    <p className="text-gray-600">info@excellenceacademy.edu</p>
+                    <p className="text-gray-600">
+                      info@ahilyagautamvidyapeeth.edu
+                    </p>
                   </div>
                 </motion.div>
 
